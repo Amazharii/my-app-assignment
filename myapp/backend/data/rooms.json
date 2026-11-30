@@ -1,0 +1,16 @@
+[
+  {
+    "id": "r1",
+    "name": "Bayou City Room",
+    "capacity": 12,
+    "equipment": ["Projector", "Whiteboard", "Conference Phone"],
+    "foodAllowed": true
+  },
+  {
+    "id": "r2",
+    "name": "Cullen Room",
+    "capacity": 8,
+    "equipment": ["TV Screen", "Whiteboard"],
+    "foodAllowed": false
+  }
+]
